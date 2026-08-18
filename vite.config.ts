@@ -29,18 +29,17 @@ export default defineConfig((mode) => {
       },
     },
     assetsInclude: ['**/*.hdr', '**/*.glb'],
+    optimizeDeps: {
+      exclude: ['@dimforge/rapier3d-compat'],
+    },
     base: VITE_APP_BASE_URL,
     build: {
       assetsDir: 'static',
       emptyOutDir: true,
       minify: 'esbuild',
-      // 设置最终构建的浏览器兼容目标
-      target: 'es2015',
-      // 构建后是否生成 source map 文件
+      target: 'es2022',
       sourcemap: false,
-      //  chunk 大小警告的限制（以 kbs 为单位）
       chunkSizeWarningLimit: 2000,
-      // 启用/禁用 gzip 压缩大小报告
       reportCompressedSize: false,
       outDir: VITE_APP_BUILD_NAME,
       rollupOptions: {

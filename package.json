@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.0",
   "type": "module",
+  "packageManager": "pnpm@9.15.9",
   "author": {
     "name": "answer"
   },
@@ -11,15 +12,17 @@
     "serve": "vite",
     "build": "vue-tsc -b && vite build",
     "build:pro": "vue-tsc -b && vite build --mode production",
+    "bake:hd-terrain": "node scripts/bake-hd-terrain.mjs",
     "preview": "vite preview",
     "lint": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings 0",
     "lint:fix": "eslint . --ext ts,tsx --report-unused-disable-directives --max-warnings=0 --fix",
     "lint:stylelint": "stylelint --cache --fix \"**/*.{less,postcss,css,scss}\" --cache --cache-location node_modules/.cache/stylelint/",
-    "prepare": "husky",
+    "prepare": "node -e \"if(!process.env.VERCEL){try{require('child_process').execSync('husky',{stdio:'inherit'})}catch(e){}}\"",
     "lint:lint-staged": "lint-staged",
     "commitlint": "commitlint --edit"
   },
   "dependencies": {
+    "@dimforge/rapier3d-compat": "^0.19.3",
     "@element-plus/icons-vue": "^2.3.1",
     "@vitejs/plugin-vue-jsx": "^3.0.1",
     "disable-devtool": "^0.3.8",
@@ -31,9 +34,12 @@
     "sass": "^1.84.0",
     "sass-loader": "^16.0.4",
     "three": "^0.185.0",
+    "three-mesh-bvh": "^0.9.14",
+    "three-pathfinding": "^1.3.0",
     "three-viewport-gizmo": "^2.2.0",
     "vue": "^3.5.13",
-    "vue-router": "^4.0.13"
+    "vue-router": "^4.0.13",
+    "yuka": "^0.7.8"
   },
   "devDependencies": {
     "@commitlint/cli": "^19.7.1",

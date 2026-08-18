@@ -4,9 +4,10 @@
 <head>
   <meta charset="UTF-8" />
   <link rel="shortcut icon" type="image/x-icon" href="./favicon.ico" />
-  <meta name="keywords" content="three.js,Three.js,threejs,Threejs,three.js编辑器,three.js场景编辑器,three.js模型编辑器" />
+  <meta name="keywords" content="Grudge Studio,Warlords Engine,ThreeFlow,three.js,Warlords prefabs,uMMORPG" />
+  <meta name="description" content="Grudge Studio Warlords Engine — ThreeFlow fork for era layout, CDN prefabs, Rapier, and MMO AI stamps." />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ThreeFlow(3D场景编辑器)</title>
+  <title>Grudge Studio · Warlords Engine</title>
   <style>
     #loading-mark {
       position: absolute;
@@ -22,8 +23,8 @@
         width: 100%;
         height: 100%;
         transition: opacity 0.3s;
-        /* 更改背景渐变色为更柔和的色调 */
-        background: linear-gradient(135deg, #2a2a3e 0%, #1f2937 100%);
+        /* softer background gradient */
+        background: linear-gradient(135deg, #1a1408 0%, #0c1018 100%);
 
         .loading {
           width: 200px;
@@ -33,7 +34,7 @@
           img {
             width: 120px;
             height: 120px;
-            /* 添加图片过渡效果 */
+            /* 添加image过渡效果 */
             opacity: 0.9;
             transition: opacity 0.3s;
           }
@@ -42,17 +43,17 @@
         .loading-txt {
           margin-top: 12px;
           font-size: 16px;
-          /* 更改文字颜色为更柔和的色调 */
-          color: #94a3b8;
+          /* 更改文字color为更柔和的色调 */
+          color: #c9a227;
           text-align: center;
           letter-spacing: 2px;
-          /* 添加更柔和的动画效果 */
+          /* softer animation */
           animation: pulse 2s ease-in-out infinite;
         }
       }
     }
 
-    /* 添加脉冲动画关键帧 */
+    /* pulse keyframes */
     @keyframes pulse {
       0% {
         opacity: 0.6;
@@ -75,21 +76,11 @@
       <div class="loading-box">
         <div class="loading">
           <img src="./image/loading.svg" />
-          <div class="loading-txt">加载中...</div>
+          <div class="loading-txt">GRUDGE STUDIO</div>
         </div>
       </div>
     </div>
   </div>
   <script type="module" src="/src/main.ts"></script>
 </body>
-<script>
-  var _hmt = _hmt || [];
-  (function () {
-    var hm = document.createElement("script");
-    hm.src = "https://hm.baidu.com/hm.js?afa5dc1945086e0af9ab9fee4b4365c9";
-    var s = document.getElementsByTagName("script")[0];
-    s.parentNode.insertBefore(hm, s);
-  })();
-</script>
-
 </html>

@@ -14,7 +14,7 @@
         <component :is="item.component" />
       </el-tab-pane>
     </el-tabs>
-    <!-- 变换控制器模型切换 -->
+    <!-- transform mode switch -->
     <TransformControls />
   </div>
 </template>
@@ -24,21 +24,39 @@ import TransformControls from './TransformControls/index.vue';
 import SceneContent from './SceneContent/index.vue';
 import ProjectConfig from './ProjectConfig/index.vue';
 import HelpDescribe from './HelpDescribe/index.vue';
+import SystemsPanel from './SystemsPanel/index.vue';
+import ScriptPanel from './ScriptPanel/index.vue';
+import AiWorkerPanel from './AiWorkerPanel/index.vue';
 import { useSceneStore } from '@/store/sceneEditStore';
 const store = useSceneStore();
 const tabList = [
   {
-    name: '场景内容',
+    name: 'Scene',
     key: 'scene',
     component: SceneContent,
   },
   {
-    name: '项目配置',
+    name: 'Systems',
+    key: 'systems',
+    component: SystemsPanel,
+  },
+  {
+    name: 'Script',
+    key: 'script',
+    component: ScriptPanel,
+  },
+  {
+    name: 'AI',
+    key: 'ai',
+    component: AiWorkerPanel,
+  },
+  {
+    name: 'Project',
     key: 'projectConfig',
     component: ProjectConfig,
   },
   {
-    name: '帮助',
+    name: 'About',
     key: 'help',
     component: HelpDescribe,
   },
